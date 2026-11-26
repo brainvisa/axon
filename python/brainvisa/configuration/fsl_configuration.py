@@ -64,4 +64,4 @@ class FSLConfiguration(ConfigurationGroup):
             if os.path.exists(conda_prefix) and os.path.exists(os.path.join(conda_prefix, 'etc', 'fslconf')) \
                     and not self.fsldir:
                 self.fsldir = conda_prefix
-                self.fsl_commands_prefix = None
+                self.fsl_commands_prefix = ''
