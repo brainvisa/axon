@@ -319,6 +319,9 @@ FileType('Intracranial labels', 'Label Volume')
 FileType('Intracranial mask', 'Label Volume')
 FileType('Subcortical labels', 'Label Volume')
 FileType('Cortical Thickness map', '3D Volume')
+# Generic head tissue labels from segmentations (ex: SPM masks, SynthSeg, ...)
+FileType('Head tissue labels', 'Label Volume')
+FileType('Head tissue labels translation', 'Text file', 'JSON file')
 
 FileType('T1 MRI Analysis Directory', 'Directory')
 
